@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault">
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+
+    <style name="TextAppearance.Timer" parent="android:TextAppearance">
+        <item name="android:textSize">36sp</item>
+        <item name="android:textColor">@color/text_timer</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.MetricValue" parent="android:TextAppearance">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.MetricLabel" parent="android:TextAppearance">
+        <item name="android:textSize">9sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="Button.Start" parent="android:Widget.Button">
+        <item name="android:backgroundTint">@color/btn_start</item>
+        <item name="android:textColor">@color/btn_text</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Button.Pause" parent="android:Widget.Button">
+        <item name="android:backgroundTint">@color/btn_pause</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

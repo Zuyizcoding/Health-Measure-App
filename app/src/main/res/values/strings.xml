@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Health Measure</string>
+    <string name="start">START</string>
+    <string name="pause">PAUSE</string>
+    <string name="resume">RESUME</string>
+    <string name="heart_rate_label">❤ HEART RATE</string>
+    <string name="calories_label">🔥 CALORIES</string>
+    <string name="distance_label">📍 DISTANCE</string>
+    <string name="laps_label">🏃 LAPS</string>
+    <string name="unit_bpm">BPM</string>
+    <string name="unit_kcal">kcal</string>
+    <string name="unit_km">km</string>
+    <string name="default_value">--</string>
+    <string name="exercise_not_available">Exercise not available on this device</string>
+    <string name="permission_required">Body sensor permission required</string>
+</resources>

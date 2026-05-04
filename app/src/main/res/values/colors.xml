@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0A0A0F</color>
+    <color name="surface">#1A1A2E</color>
+    <color name="surface_card">#16213E</color>
+    <color name="primary">#0F3460</color>
+    <color name="accent">#E94560</color>
+    <color name="accent_green">#00D4AA</color>
+    <color name="accent_orange">#FF6B35</color>
+    <color name="accent_blue">#4ECDC4</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0C0</color>
+    <color name="text_timer">#00D4AA</color>
+    <color name="btn_start">#00D4AA</color>
+    <color name="btn_pause">#E94560</color>
+    <color name="btn_text">#0A0A0F</color>
+    <color name="divider">#2A2A3E</color>
+</resources>

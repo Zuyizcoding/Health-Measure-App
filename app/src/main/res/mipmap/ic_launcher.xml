@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Nền hình tròn màu xanh -->
+    <path
+        android:fillColor="#00D4AA"
+        android:pathData="M54,54m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0"/>
+    <!-- Icon trái tim màu trắng ở giữa -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,72 C54,72 30,52 30,38 C30,28 38,20 48,20 C54,20 54,26 54,26 C54,26 54,20 60,20 C70,20 78,28 78,38 C78,52 54,72 54,72 Z" />
+</vector>
